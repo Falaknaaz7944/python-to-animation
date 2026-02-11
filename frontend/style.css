@@ -1,0 +1,52 @@
+body {
+  background: #0f0f1a;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+#scene {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 40px;
+  align-items: center;
+}
+
+.zone {
+  width: 200px;
+  min-height: 300px;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+#stack {
+  background: linear-gradient(135deg, #ff6aa2, #ff9ecb);
+}
+
+#heap {
+  background: linear-gradient(135deg, #6a8bff, #9ecbff);
+}
+
+#compute {
+  width: 80px;
+  height: 80px;
+  background: gold;
+  border-radius: 50%;
+  font-size: 36px;
+  line-height: 80px;
+  color: black;
+  font-weight: bold;
+}
+
+.var {
+  background: rgba(0,0,0,0.3);
+  margin: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0.6); opacity: 0 }
+  to { transform: scale(1); opacity: 1 }
+}
